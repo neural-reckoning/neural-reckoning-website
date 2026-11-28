@@ -3,3 +3,19 @@
 {% endif %}
 <b><a href="talk_{{talk.key}}.html">{{talk.name}}</a></b><br/>
 <a href="{{ talk.author_objects[0].url }}">{{ talk.author_objects[0].name }}</a> at <i>{{ talk.venue }}</i>{% if not hide_date %} ({{ talk.year }}){% endif %}
+<br/>
+{% for url_name, url in talk.urls %}
+    {% set url_icon = '' %}
+    {% if url_name=='Video' %}
+        {% set url_icon = '<i class="fa-brands fa-youtube"></i>' %}
+    {% endif %}
+    {% if url_name=='PDF' %}
+        {% set url_icon = '<i class="fa-regular fa-file-pdf"></i>' %}
+    {% endif %}
+    {% if url_name=='PPTX' %}
+        {% set url_icon = '<i class="fa-regular fa-file-powerpoint"></i>' %}
+    {% endif %}
+    {% if url_icon %}
+        <a href="{{ url }}">{{ url_icon }}</a>
+    {% endif %}
+{% endfor %}
