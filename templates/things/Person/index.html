@@ -2,7 +2,18 @@
 
 {% block main %}
 
-<h2 class="mb-5">Lab members</h2>
+<h2 class="mb-5">Everyone</h2>
+
+{% for position in positions_in_order %}
+    {% if not grouped_members[position] %}{% continue %}{% endif %}
+    {% for member in grouped_members[position] | sort(attribute='author_names') | sort(attribute='dates', reverse=(position=='former')) %}
+        {% if os.path.exists('files/photos/photo_'+member.key+'.jpg') %}
+            <a href="{{member.key}}.html"><img src="photo_{{member.key}}.m.circ.png" {% if member.position=="former" %} class="old-photo"{% endif %} style="max-height: 100px; max-width: 100px;" data-toggle="tooltip" data-placement="bottom" data-html="true" title="<b><u>{{ member.name }}</u></b> ({{ member.dates[0] }}-{{member.dates[1]}})<br/>{{ member.short }}"/></a>
+        {% endif %}
+    {% endfor %}
+{% endfor %}
+
+<h2 class="mb-5 mt-5">In more detail</h2>
 
 {% for position in positions_in_order %}
     {% if not grouped_members[position] %}{% continue %}{% endif %}
@@ -14,4 +25,12 @@
     {% endfor %}
 {% endfor %}
 
+{% endblock %}
+
+{% block extra_end_of_body %}
+<script>
+    $(function () {
+        $('[data-toggle="tooltip"]').tooltip({html: true})
+    });
+</script>
 {% endblock %}
