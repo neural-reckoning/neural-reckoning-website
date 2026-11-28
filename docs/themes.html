@@ -174,10 +174,10 @@ graph LR
     style mathematics fill:#f8fcc0,stroke:#f8fcc0
     click mathematics "publication_category_mathematics.html" "Open category Mathematics"
     metascience[Metascience]
-    style metascience fill:#e4f4ab,stroke:#e4f4ab
+    style metascience fill:#e5f5ac,stroke:#e5f5ac
     click metascience "publication_category_metascience.html" "Open category Metascience"
     modelling[Modelling]
-    style modelling fill:#a6da8b,stroke:#a6da8b
+    style modelling fill:#a4d98a,stroke:#a4d98a
     click modelling "publication_category_modelling.html" "Open category Modelling"
     multimodal[Multimodal]
     style multimodal fill:#f6fcb8,stroke:#f6fcb8
@@ -189,10 +189,10 @@ graph LR
     style neuralsimulation fill:#e1f3a9,stroke:#e1f3a9
     click neuralsimulation "publication_category_neuralsimulation.html" "Open category Neural simulation"
     neuroinformatics[Neuroinformatics]
-    style neuroinformatics fill:#bce395,stroke:#bce395
+    style neuroinformatics fill:#bde496,stroke:#bde496
     click neuroinformatics "publication_category_neuroinformatics.html" "Open category Neuroinformatics"
     neuromorphic[Neuromorphic]
-    style neuromorphic fill:#e4f4ab,stroke:#e4f4ab
+    style neuromorphic fill:#e5f5ac,stroke:#e5f5ac
     click neuromorphic "publication_category_neuromorphic.html" "Open category Neuromorphic"
     neuroscience[Neuroscience]
     style neuroscience fill:#2f934d,stroke:#2f934d
@@ -201,10 +201,10 @@ graph LR
     style plasticity fill:#f7fcbc,stroke:#f7fcbc
     click plasticity "publication_category_plasticity.html" "Open category Plasticity"
     sensory[Sensory]
-    style sensory fill:#a7db8c,stroke:#a7db8c
+    style sensory fill:#a9db8c,stroke:#a9db8c
     click sensory "publication_category_sensory.html" "Open category Sensory"
     software[Software]
-    style software fill:#a2d88a,stroke:#a2d88a
+    style software fill:#a4d98a,stroke:#a4d98a
     click software "publication_category_software.html" "Open category Software"
     soundlocalisation[Sound localisation]
     style soundlocalisation fill:#ebf7b0,stroke:#ebf7b0
@@ -213,7 +213,7 @@ graph LR
     style spikesorting fill:#f8fcc0,stroke:#f8fcc0
     click spikesorting "publication_category_spikesorting.html" "Open category Spike sorting"
     spiking[Spiking]
-    style spiking fill:#8bce81,stroke:#8bce81
+    style spiking fill:#8dcf81,stroke:#8dcf81
     click spiking "publication_category_spiking.html" "Open category Spiking"
     virtualreality[Virtual reality]
     style virtualreality fill:#f6fcb8,stroke:#f6fcb8
@@ -235,28 +235,28 @@ graph LR
     multimodal
     neuraldataanalysis --> spikesorting
     neuralsimulation --> brian
-    neuroinformatics --> neuraldataanalysis
     neuroinformatics --> spikesorting
     neuroinformatics --> neuralsimulation
+    neuroinformatics --> neuraldataanalysis
     neuromorphic
-    neuroscience --> modelling
-    neuroscience --> spiking
     neuroscience --> neuroinformatics
-    neuroscience --> soundlocalisation
+    neuroscience --> spiking
     neuroscience --> learning
+    neuroscience --> soundlocalisation
     neuroscience --> plasticity
+    neuroscience --> modelling
     plasticity
+    sensory --> virtualreality
     sensory --> multimodal
     sensory --> visual
     sensory --> auditory
-    sensory --> virtualreality
     software --> neuroinformatics
     soundlocalisation
     spikesorting
     spiking --> brian
-    spiking --> neuromorphic
-    spiking --> spikesorting
     spiking --> neuralsimulation
+    spiking --> spikesorting
+    spiking --> neuromorphic
     virtualreality
     visual
     visualisation</pre>

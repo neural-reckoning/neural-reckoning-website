@@ -29,6 +29,14 @@
 </description>
         </item>
         <item>
+            <title>Paper: Invariance before structure: two modes of emergent compression in representation learning</title>
+            <link>https://neural-reckoning.org/pub_invariance_before_structure.html</link>
+            <guid>https://neural-reckoning.org/pub_invariance_before_structure.html</guid>
+            <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+                <description>Learned representations show striking invariance across biological and artificial neural networks, with different substrates and variations driven by drift, heterogeneity and initialisation. To understand this invariance, we propose Emergent Adaptive Representation Learning (EARL), a framework that distinguishes two modes of emergence in learned representations: state-space compression, where a learned representation gains predictive power over its own future beyond what the network's units can predict individually, and parameter-space compression, where networks with different micro-level parameters converge to the same representation. We formalise both as Fisher sensitivities and introduce ensemble-level information-theoretic measures for each. In a recurrent reservoir with a trained bottleneck, parameter-space compression rises within the first few epochs of training and partly independently of the task, whereas state-space compression rises about 30 epochs later and only when the network begins to learn the temporal structure of the task. These results suggest that invariance to the substrate and task-specific emergent structure are acquired in distinct phases of learning. 
+</description>
+        </item>
+        <item>
             <title>Paper: Input-dependent Neuromodulation Enhances Mixed-Signal Neuromorphic Hardware</title>
             <link>https://neural-reckoning.org/pub_neuromodulation_mixed_signal_neuromorphic.html</link>
             <guid>https://neural-reckoning.org/pub_neuromodulation_mixed_signal_neuromorphic.html</guid>
@@ -158,13 +166,6 @@
             <pubDate>Fri, 12 Dec 2025 00:00:00 +0000</pubDate>
                 <description>I start by asking what could it mean to understand the brain. My answer is that we need to understand the nontrivial thing that only the brain can do ("intelligence", although that's a risky word). I argue for a definition of intelligence that includes resource efficiency as a core part, and suggest that this may be why machine learning approaches with such vast resources produce intelligence so unlike human intelligence. I illustrate with examples from multimodal perception and modularity, and discuss how this might be useful for our ongoing work in heterogeneity, delays and neuromodulation.
 </description>
-        </item>
-        <item>
-            <title>Paper: Exploiting heterogeneous delays for efficient computation in low-bit neural networks</title>
-            <link>https://neural-reckoning.org/pub_heterogeneous_delays_low_bit.html</link>
-            <guid>https://neural-reckoning.org/pub_heterogeneous_delays_low_bit.html</guid>
-            <pubDate>Fri, 31 Oct 2025 00:00:00 +0000</pubDate>
-                <description>Neural networks rely on learning synaptic weights. However, this overlooks other neural parameters that can also be learned and may be utilized by the brain. One such parameter is the delay: the brain exhibits complex temporal dynamics with heterogeneous delays, where signals are transmitted asynchronously between neurons. It has been theorized that this delay heterogeneity, rather than a cost to be minimized, can be exploited in embodied contexts where task-relevant information naturally sits contextually in the time domain. We test this hypothesis by training spiking neural networks to modify not only their weights but also their delays at different levels of precision. We find that delay heterogeneity enables state-of-the-art performance on temporally complex neuromorphic problems and can be achieved even when weights are extremely imprecise (1.58-bit ternary precision: just positive, negative, or absent). By enabling high performance with extremely low-precision weights, delay heterogeneity allows memory-efficient solutions that maintain state-of-the-art accuracy even when weights are compressed over an order of magnitude more aggressively than typically studied weight-only networks. We show how delays and time-constants adaptively trade-off, and reveal through ablation that task performance depends on task-appropriate delay distributions, with temporally-complex tasks requiring longer delays. Our results suggest temporal heterogeneity is an important principle for efficient computation, particularly when task-relevant information is temporal - as in the physical world - with implications for embodied intelligent systems and neuromorphic hardware.</description>
         </item>
     </channel>
 </rss>
